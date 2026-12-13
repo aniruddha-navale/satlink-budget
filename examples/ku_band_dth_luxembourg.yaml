@@ -1,0 +1,19 @@
+# Example: Ku-band direct-to-home TV downlink received in Luxembourg.
+# The satellite and terminal values are typical illustrative figures,
+# not the specification of any particular satellite.
+name: "Ku-band DTH downlink, 19.2 E to Luxembourg, 80 cm dish"
+station_lat: 49.6116
+station_lon: 6.1319
+station_alt_km: 0.3
+satellite_lon: 19.2
+freq_ghz: 11.7
+sat_eirp_dbw: 51.0              # EIRP towards the station
+antenna_diameter_m: 0.8
+antenna_efficiency: 0.65
+antenna_noise_temp_k: 40.0      # clear-sky antenna noise
+lna_noise_temp_k: 60.0          # LNB noise figure of about 0.8 dB
+symbol_rate_msps: 27.5
+required_esn0_db: 5.18          # DVB-S2 QPSK 5/6 (ETSI EN 302 307, quasi error free)
+implementation_margin_db: 1.0
+pointing_loss_db: 0.3
+other_losses_db: 0.3
